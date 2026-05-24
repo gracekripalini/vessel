@@ -48,16 +48,4 @@ Open [http://localhost:5173](http://localhost:5173), set a teacher password, and
 - [Vite](https://vite.dev/)
 - Web Crypto API (AES-GCM, PBKDF2)
 
-## What Vessel is not
 
-- Not a medical or diagnostic tool
-- Not multi-device cloud sync (local-first by design)
-- Not a replacement for professional assessment or safeguarding processes
-
-## Hosting (optional)
-
-Pushing this repo to GitHub only stores the **source code**. To share a live URL with others, deploy the built app (`npm run build`) to a static host (e.g. Vercel, Netlify, or GitHub Pages). Each user's encrypted data still lives in their own browser unless you add a backend later.
-
-## License
-
-Private project — add a license here if you plan to open-source it.
